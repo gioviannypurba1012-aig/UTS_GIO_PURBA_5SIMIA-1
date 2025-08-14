@@ -1,0 +1,24 @@
+name: uts_pemesanan
+description: Aplikasi Pemesanan Makanan untuk UTS
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/nasi_goreng.png
+    - assets/kentang_goreng.png
+    - assets/es_teh.png
